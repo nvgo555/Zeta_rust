@@ -1,1 +1,1 @@
-[{"fqn":"Code.zeta_rs.ntt.Ntt.conv","label":"Ntt.conv","module":""},{"fqn":"Code.zeta_rs.spectral.S3Galois.compose_indices","label":"S3Galois.compose_indices","module":""}]
+[{"fqn":"Code.zeta_rs.ntt.Ntt.conv","label":"Ntt.conv","module":"zeta_rs.ntt"},{"fqn":"Code.zeta_rs.spectral.S3Galois.compose_indices","label":"S3Galois.compose_indices","module":"zeta_rs.spectral"}]

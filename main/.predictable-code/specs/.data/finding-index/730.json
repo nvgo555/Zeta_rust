@@ -1,1 +1,1 @@
-[{"claim":"defect","key":"Code.zeta_rs.attention.SpectralAttention.forward|il4.null-dereference","module":"","page":0}]
+[{"claim":"defect","key":"Code.zeta_rs.attention.SpectralAttention.forward|il4.null-dereference","module":"zeta_rs.attention","page":0}]

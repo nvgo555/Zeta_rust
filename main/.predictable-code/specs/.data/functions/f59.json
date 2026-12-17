@@ -1,1 +1,1 @@
-[{"calleePage":[],"callees":0,"callerPage":[],"callers":0,"danglingCalls":1,"fqn":"Code.zeta_rs.constants.ETA_IPOW.deref","isEntryPoint":false,"isolated":true,"module":"","reachable":true}]
+[{"calleePage":[{"callees":0,"callers":8,"danglingCalls":0,"fqn":"Code.zeta_rs.constants.deref.__stability","isEntryPoint":false,"module":"zeta_rs.constants","reachable":true}],"callees":1,"callerPage":[],"callers":0,"danglingCalls":0,"fqn":"Code.zeta_rs.constants.ETA_IPOW.deref","isEntryPoint":true,"isolated":false,"module":"zeta_rs.constants","reachable":true}]

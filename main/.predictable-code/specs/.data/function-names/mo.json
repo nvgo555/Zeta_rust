@@ -1,1 +1,1 @@
-[{"fqn":"Code.zeta_rs.ntt.mod_inv","label":"ntt.mod_inv","module":""}]
+[{"fqn":"Code.zeta_rs.ntt.mod_inv","label":"ntt.mod_inv","module":"zeta_rs.ntt"},{"fqn":"Code.zeta_rs.ntt.mod_pow","label":"ntt.mod_pow","module":"zeta_rs.ntt"}]

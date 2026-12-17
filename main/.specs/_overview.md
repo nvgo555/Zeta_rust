@@ -1,0 +1,51 @@
+---
+predictable: overview
+---
+## Project overview
+
+`main` is made of 1 area — bin — plus the project root, described area by area below. Written by the run of 2026-12-17T14:11:57+00:00[UTC].
+
+`main` — “This repository is a **fork** of the official Rust implementation of the Zeta p-adic AI system by Dávid Navrátil.” 18 modules. 13 carry an inferred requirement, 61 requirements: 56 violated, 5 verified. 8 stated failures. Here `verified` means the operation performs that check in its own code, read from the code — nothing in this run was proved as a theorem.
+
+Needs attention: 56 violated requirements, all in `the project root`. The analysis produced 270 obligations in all: 1 reachable from current code, 236 not known to be reached by any caller, 29 at entry points nothing in the project calls and 4 the operations state and check as requirements. The requirements and the observed behaviours are on the specification pages themselves, and Needs attention below lists one finding per class of defect, so a class with several findings gets one row and the rest are on the pages below.
+
+`obligation` — one thing this run had to settle about one operation, most often that a particular failure cannot be reached. The 85 above are counted in these, and an obligation is not a finding: one the run could not settle reaches a page only when it can be stated as something a caller could act on.
+`class of defect` — the family a row stands for, not one occurrence. A class can hold several distinct checks, so one row can stand for several findings. The module list further down gives each file's own counts.
+
+### How these numbers reconcile
+
+5 of the stated failures on those pages come from the deterministic inference rather than from this analysis, so they are counted in the module census at the top of this page and not in the obligation total above. The rest name a throw and the condition that reaches it, and no caller this analysis can see is known to meet that condition — so they are counted here rather than stated as something a caller must do. 3 of those 236 are on their own pages as failures the operation can raise, each naming the function that performs the check; the other 233 are among the findings in Predictable Code (the Control Center, or your editor).
+
+13 of 18 modules produced an inferred requirement. The other 5 produced none — that is not evidence they are correct. Here, a module is a translated source file with at least one declaration; test files are not counted. This analysis looked at 119 functions: 49 carry an obligation it could not discharge, 67 came back clean, and 3 it began and did not finish. 8 of those 49 do not reach a page: an obligation this analysis cannot state in a way a reader could act on is counted here and withheld there. 66 of the 67 had no recorded obligation, so nothing was established about those. Here `clean` means this analysis refuted nothing, never that nothing is wrong. No requirement was proved in this run: `verified` means the operation performs the check in its own code, read from that code, and nothing here was discharged as a theorem.
+
+### project root
+
+Modules: Unmapped · Attention · Axioms · Buchberger and 13 more
+
+13 of 17 modules carry an inferred requirement, 61 requirements: 56 violated, 5 verified. 8 stated failures. Not every row below repeats its requirement as a count, so the tallies there add up to fewer than this.
+
+- `Unmapped` — `new'` can fail with the error `Panic`. 3 stated failures.
+- `attention.rs` — Requires for `forward`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated] and 1 more rule. 2 requirements: 2 violated. `forward` has 4 failure conditions and 2 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `axioms.rs` — Requires for `verify_all`: 0 is at most 0 and 0 is less than the `length` of `T3_POW` [violated]. `verify_all` has 3 failure conditions and 1 of them is stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `buchberger.rs` — Requires for `groebner_reduce`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated]; for `nullstellensatz_correction`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated]; `scale` is not null [violated] and 1 more rule. 4 requirements: 4 violated. `groebner_reduce` has 3 failure conditions and 1 of them is stated on its page and `nullstellensatz_correction` has 7 failure conditions and 4 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `constants.rs` — Requires for `val_13`: 0 is at most `d` and `d` is less than the `length` of `VAL_LUT` [violated].
+- `embed.rs` — Requires for `forward`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated]; `left_val` is equal to `right_val` [verified]; `v` is not equal to 0 [violated] and 2 more rules. 5 requirements: 4 violated, 1 verified. `forward` has 7 failure conditions and 5 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `gqm.rs` — Requires for `absorb`: 0 is at most 0 and 0 is less than the `length` of the value of `shape`(`corr`) [violated]; for `spectral_correction`: 0 is at most `i_2` and `i_2` is less than the `length` of `diag` [violated] and 3 more rules. 5 requirements: 5 violated. `absorb` has 15 failure conditions and 3 of them are stated on its page and `spectral_correction` has 7 failure conditions and 3 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `hilbert.rs` — Requires for `layer_norm`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated]. `layer_norm` has 3 failure conditions and 1 of them is stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `linear.rs` — Requires for `alg_dropout` and `born_norm`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated] and 5 more rules. 7 requirements: 7 violated. `alg_dropout` has 6 failure conditions and 2 of them are stated on its page, `born_norm` has 4 failure conditions and 1 of them is stated on its page, `laplacian` has 3 failure conditions and 1 of them is stated on its page, `ring_attend` has 4 failure conditions and 1 of them is stated on its page and `ring_lin` has 4 failure conditions and 1 of them is stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `model.rs` — Requires for `forward` and `train_step`: 0 is at most 0 and 0 is less than the `length` of `shape` [violated] and 4 more rules. 6 requirements: 6 violated. `forward` has 11 failure conditions and 2 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `ntt.rs` — Requires for `conv`: 0 is at most `i` and `i` is less than the `length` of `a_ntt` [violated]; for `ntt_mut`: 0 is at most `n` and `n` is less than the `length` of `NTT_SCALAR` [violated] and 2 more rules. `intt` and `ntt_mut` can fail with the error `Panic`; `conv` can be rejected with the error "Panic" — it delegates to `intt`, which enforces that precondition; `conv` and `ntt` can be rejected with the error "Panic" — it delegates to `ntt_mut`, which enforces that precondition. 2 requirements: 2 violated. 5 stated failures. `intt` has 4 failure conditions and 1 of them is stated on its page and `ntt_mut` has 4 failure conditions and 2 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `ring.rs` — Requires for `mul`: 0 is at most 0 and 0 is less than the `length` of the `0` of the `F169` [violated]; for `add`: 0 is at most 0 and 0 is less than the `length` of the `0` of the `Z13Eta` [violated] and 13 more rules. 15 requirements: 14 violated, 1 verified. `mul` has 6 failure conditions and 5 of them are stated on its page, `add` has 6 failure conditions and 1 of them is stated on its page, `inv` has 3 failure conditions and 1 of them is stated on its page, `neg` has 3 failure conditions and 1 of them is stated on its page, `norm` has 5 failure conditions and 4 of them are stated on its page, `phi1` has 3 failure conditions and 1 of them is stated on its page, `phi2` has 4 failure conditions and 1 of them is stated on its page, `smul` has 3 failure conditions and 1 of them is stated on its page, `sub` has 6 failure conditions and 1 of them is stated on its page and `trace` has 3 failure conditions and 1 of them is stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `spectral.rs` — Requires for `proj`: 0 is at most 0 and 0 is less than the `length` of the `0` of `x` [violated] and 4 more rules. 5 requirements: 5 violated. `proj` has 21 failure conditions and 1 of them is stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+- `witt.rs` — Requires for `from_ring`: 0 is at most 0 and 0 is less than the `length` of `data` [verified]; for `to_ring`: 0 is at most 0 and 0 is less than the `length` of the `data` of the `WittVector` [verified] and 5 more rules. 7 requirements: 4 violated, 3 verified. `wadd` has 10 failure conditions and 3 of them are stated on its page and `wmul` has 40 failure conditions and 4 of them are stated on its page — the rest are in the findings in Predictable Code (the Control Center, or your editor).
+
+### `bin`
+
+0 of 1 modules carry an inferred requirement.
+
+A requirement is a condition an operation needs in order not to fail in the way its own row names — an operation with several failures carries a row for each, and meeting one says nothing about the others. Some a caller supplies, others the operation establishes and checks itself. Nobody has checked the callers.
+
+**verified** — the operation checks this and refuses when it fails.
+**violated** — the analysis found a case where the condition fails.
+
+**stated failure** — the operation is stated to fail with a named error — a behaviour it has, and one this analysis did not settle as prevented.

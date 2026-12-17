@@ -1,1 +1,1 @@
-[{"fqn":"Code.zeta_rs.ring.F169.mul","label":"F169.mul","module":""},{"fqn":"Code.zeta_rs.ring.Z13Eta.mul","label":"Z13Eta.mul","module":""}]
+[{"fqn":"Code.zeta_rs.ring.F169.mul","label":"F169.mul","module":"zeta_rs.ring"},{"fqn":"Code.zeta_rs.ring.Z13Eta.mul","label":"Z13Eta.mul","module":"zeta_rs.ring"}]

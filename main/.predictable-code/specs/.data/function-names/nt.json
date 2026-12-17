@@ -1,1 +1,1 @@
-[{"fqn":"Code.zeta_rs.ntt.Ntt.ntt","label":"Ntt.ntt","module":""},{"fqn":"Code.zeta_rs.ntt.Ntt.ntt_mut","label":"Ntt.ntt_mut","module":""}]
+[{"fqn":"Code.zeta_rs.ntt.Ntt.ntt","label":"Ntt.ntt","module":"zeta_rs.ntt"},{"fqn":"Code.zeta_rs.ntt.Ntt.ntt_mut","label":"Ntt.ntt_mut","module":"zeta_rs.ntt"}]

@@ -1,1 +1,1 @@
-[{"fqn":"Code.zeta_rs.gqm.ErrorCache.spectral_correction","label":"ErrorCache.spectral_correction","module":""},{"fqn":"Code.zeta_rs.spectral.SylvesterProjectors.split","label":"SylvesterProjectors.split","module":""}]
+[{"fqn":"Code.zeta_rs.gqm.ErrorCache.spectral_correction","label":"ErrorCache.spectral_correction","module":"zeta_rs.gqm"},{"fqn":"Code.zeta_rs.spectral.SylvesterProjectors.split","label":"SylvesterProjectors.split","module":"zeta_rs.spectral"}]
