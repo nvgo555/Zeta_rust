@@ -1,0 +1,1 @@
+[{"calleePage":[{"callees":0,"callers":33,"danglingCalls":0,"fqn":"Code.zeta_rs.ring.Z13Eta.add","isEntryPoint":false,"module":"","reachable":true}],"callees":1,"callerPage":[],"callers":0,"danglingCalls":0,"fqn":"Code.scale_bench.main","isEntryPoint":true,"isolated":false,"module":"","reachable":true}]

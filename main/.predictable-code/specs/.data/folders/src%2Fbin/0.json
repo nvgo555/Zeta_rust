@@ -1,0 +1,1 @@
+{"defects":0,"dir":"src/bin","others":1,"page":0,"pageSize":50,"rows":[{"defects":0,"defectsByLanguage":{},"findings":[{"claim":"undecided","key":"Code.scale_bench.main|il7.arithmetic"}],"kind":"file","name":"scale_bench.rs","others":1,"path":"src/bin/scale_bench.rs"}],"total":1}

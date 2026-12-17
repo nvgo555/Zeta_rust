@@ -1,0 +1,17 @@
+{"sourceExtensions": ["rs"],
+ "sandbox": null,
+ "runtime": null,
+ "name": "Zeta_rust",
+ "mode": "yolo",
+ "maxRegenerateIterations": null,
+ "maxReconcileIterations": 3,
+ "guidelines": [],
+ "excludePaths": null,
+ "docPaths": ["."],
+ "docExtensions": ["md"],
+ "defaultSpecsDir": null,
+ "codePaths": ["src"],
+ "aiProvider":
+ {"model": "claude-sonnet-5",
+  "fastModel": "claude-haiku-4-5",
+  "engine": "claudeCode"}}
